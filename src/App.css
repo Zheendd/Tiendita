@@ -138,6 +138,41 @@ button {
   gap: 10px;
 }
 
+.user-link {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 0 12px;
+  color: #f3d9df;
+  background: rgb(215 140 157 / 9%);
+  border: 1px solid rgb(215 140 157 / 38%);
+  border-radius: 999px;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 180ms ease;
+}
+
+.user-link:hover,
+.user-link:focus-visible {
+  color: var(--ink);
+  background: #e7a9b5;
+  border-color: #e7a9b5;
+  outline: none;
+}
+
+.user-link__icon {
+  width: 15px;
+  height: 15px;
+  flex: 0 0 auto;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
 .currency-toggle,
 .cart-button {
   min-height: 40px;
@@ -1231,7 +1266,19 @@ button {
   }
 
   .store-actions {
-    gap: 6px;
+    gap: 5px;
+  }
+
+  .user-link {
+    min-height: 34px;
+    gap: 4px;
+    padding-inline: 8px;
+    font-size: 9px;
+  }
+
+  .user-link__icon {
+    width: 13px;
+    height: 13px;
   }
 
   .currency-toggle {

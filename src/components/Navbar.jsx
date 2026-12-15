@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom';
+
 export default function Navbar({
   storeName = 'La Tiendita',
   logoUrl = '',
@@ -34,6 +36,18 @@ export default function Navbar({
         </div>
 
         <div className="store-actions">
+          <Link to="/admin" className="user-link" aria-label="Entrar al panel de administración">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              className="user-link__icon"
+            >
+              <circle cx="12" cy="8" r="3.5" />
+              <path d="M5 20c.7-3.3 3.2-5 7-5s6.3 1.7 7 5" />
+            </svg>
+            <span>Usuario</span>
+          </Link>
           <button
             type="button"
             onClick={onToggleCurrency}
