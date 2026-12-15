@@ -1183,6 +1183,14 @@ function Storefront({ initialTab = 'catalogo' }) {
       <footer className="store-footer">
         <span>LA TIENDITA</span>
         <span>Hecho para encontrar algo especial · Todos los derechos reservados</span>
+        <a
+          className="store-footer__creator"
+          href="https://nexo-app-teal-six.vercel.app"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Sitio creado por Nexo
+        </a>
       </footer>
     </div>
   );

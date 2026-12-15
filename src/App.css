@@ -1194,6 +1194,19 @@ button {
   letter-spacing: 0.12em;
 }
 
+.store-footer__creator {
+  color: #9c8d90;
+  text-decoration: none;
+  transition: color 160ms ease;
+}
+
+.store-footer__creator:hover,
+.store-footer__creator:focus-visible {
+  color: #ecc1ca;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 @media (max-width: 800px) {
   .store-header__inner,
   .store-nav,
