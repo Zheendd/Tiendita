@@ -2,7 +2,7 @@ export const storeConfig = {
   // Identidad de la tienda (fácil de editar tras hablar con el cliente)
   name: 'Mi Tienda Online',
   tagline: 'Calidad y entregas rápidas directo a tu puerta',
-  logoUrl: '', // Si está vacío, muestra el nombre con icono
+  logoUrl: '/la-tiendita-logo.jpeg',
   currency: '$',
   whatsappNumber: '5356901243', // Formato internacional sin '+'
 

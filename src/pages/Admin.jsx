@@ -3,6 +3,7 @@ import { supabase } from '../lib/supabase';; // Ajusta la ruta si tu archivo est
 import { getProductDiscount } from '../utils/productPricing';
 import { getProductVariants, parseVariantStockText } from '../utils/productVariants';
 import { customOrderTrackingStages, getTrackingStageLabel } from '../utils/orderTracking';
+import { storeConfig } from '../config/storeConfig';
 
 const suggestedCategories = [
   'Accesorios',
@@ -828,7 +829,11 @@ export default function Admin() {
     return (
       <div className="admin-login">
         <div className="admin-login__art">
-          <div className="admin-login__brandmark">LT</div>
+          <img
+            src={storeConfig.logoUrl}
+            alt="Logo de La Tiendita"
+            className="admin-login__brandmark"
+          />
           <span className="admin-login__eyebrow">LA TIENDITA · GESTIÓN</span>
           <h1>Todo en orden.<br /><em>Todo en tus manos.</em></h1>
           <p>Administra el catálogo, actualiza tus precios y acompaña cada pedido desde un solo lugar.</p>
@@ -873,7 +878,11 @@ export default function Admin() {
     <div className="admin-dashboard">
       <header className="admin-topbar">
         <div className="admin-topbar__brand">
-          <span className="admin-topbar__mark">LT</span>
+          <img
+            src={storeConfig.logoUrl}
+            alt="Logo de La Tiendita"
+            className="admin-topbar__mark"
+          />
           <div>
           <span className="admin-dashboard__eyebrow">LA TIENDITA · BACK OFFICE</span>
           <h1>Panel de administración</h1>

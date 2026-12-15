@@ -86,8 +86,12 @@ button {
 }
 
 .store-brand__logo {
+  width: 72px;
+  height: 72px;
+  flex-basis: 72px;
   object-fit: cover;
-  border: 1px solid rgb(255 255 255 / 22%);
+  border: 1px solid rgb(231 169 181 / 30%);
+  border-radius: 50%;
 }
 
 .store-brand__monogram {
@@ -1213,9 +1217,9 @@ button {
 
   .store-brand__logo,
   .store-brand__monogram {
-    width: 39px;
-    height: 39px;
-    flex-basis: 39px;
+    width: 54px;
+    height: 54px;
+    flex-basis: 54px;
   }
 
   .store-brand__copy h1 {
@@ -1950,18 +1954,12 @@ button {
 }
 
 .admin-login__brandmark {
-  width: 56px;
-  height: 56px;
-  display: grid;
-  place-items: center;
+  width: 116px;
+  height: 116px;
   margin-bottom: 34px;
-  color: var(--ink);
-  background: linear-gradient(145deg, #f3c9d0, #d78c9d);
+  object-fit: cover;
+  border: 1px solid rgb(231 169 181 / 30%);
   border-radius: 50%;
-  font-family: Georgia, serif;
-  font-size: 17px;
-  font-weight: 700;
-  letter-spacing: 0.1em;
 }
 
 .admin-login__eyebrow,
@@ -2134,17 +2132,12 @@ button {
 }
 
 .admin-topbar__mark {
-  width: 47px;
-  height: 47px;
-  display: grid;
+  width: 70px;
+  height: 70px;
   flex: 0 0 auto;
-  place-items: center;
-  color: var(--ink);
-  background: linear-gradient(145deg, #f3c9d0, #d78c9d);
+  object-fit: cover;
+  border: 1px solid rgb(231 169 181 / 30%);
   border-radius: 50%;
-  font-family: Georgia, serif;
-  font-size: 14px;
-  font-weight: 700;
 }
 
 .admin-topbar h1 {
@@ -2791,10 +2784,9 @@ button {
   }
 
   .admin-login__brandmark {
-    width: 42px;
-    height: 42px;
+    width: 86px;
+    height: 86px;
     margin-bottom: 17px;
-    font-size: 13px;
   }
 
   .admin-login__art h1 {
@@ -2840,9 +2832,8 @@ button {
   }
 
   .admin-topbar__mark {
-    width: 36px;
-    height: 36px;
-    font-size: 11px;
+    width: 48px;
+    height: 48px;
   }
 
   .admin-topbar__brand > div {
